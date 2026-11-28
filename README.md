@@ -1,8 +1,8 @@
 # Hi, I'm Aditi Gupta 👋
 
-**AI Engineer · Applied AI · Forward Deployed Engineer · Healthcare Analytics**
+**AI Engineer · Applied AI · Healthcare Analytics**
 
-I build AI agents and then check whether they really work. Before this, I spent about 8 years in analytics and software engineering, mostly healthcare analytics, plus a few years on core banking software. I have an M.S. in Computer Science from Stevens Institute of Technology.
+I build AI agents and then check whether they really work. Before this, I spent about 8 years in analytics and software engineering, mostly healthcare analytics, plus a few years on core banking software.
 
 ### 🚀 Currently Exploring
 - Improving my browser agent's reliability and testing it on a second site
