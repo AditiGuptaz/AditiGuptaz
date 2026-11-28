@@ -1,20 +1,22 @@
 # Hi, I'm Aditi Gupta 👋
 
 **AI Engineering | Generative AI | Agentic AI | Data Analytics**
+**AI Engineer · Applied AI · Forward Deployed Engineer**
 
-I'm a software engineer with an **M.S. in Computer Science from Stevens Institute of Technology**, combining experience in enterprise software development, pharmaceutical analytics, and AI application development.
+I build AI agents and then check whether they really work. Before this, I spent about 8 years in analytics and software engineering, mostly healthcare analytics, plus a few years on core banking software. I have an M.S. in Computer Science from Stevens Institute of Technology.
 
 ### 🚀 Currently Exploring
-Generative AI • AI Agents • LangGraph • RAG • LLM Evaluation • Stanford Probability for AI
+- Improving my browser agent's reliability and testing it on a second site
+- Taking Stanford's Probability for AI program
 
 ### 🛠️ Technical Skills
-- **AI & GenAI:** LangGraph, LangChain, OpenAI APIs, RAG
-- **Programming & Backend:** Python, SQL, JavaScript, FastAPI, Pydantic
-- **Data Analytics:** Tableau, Advanced Excel
-- **Web Development:** React, Node.js
+- **AI & LLMs:** LangGraph, CrewAI, LangChain, RAG, ChromaDB, LLM evaluation
+- **Programming & Backend:** Python, SQL, FastAPI, Pydantic, Docker
+- **Data & Analytics:** pandas, Tableau, Advanced Excel
+- **Web:** JavaScript, React, Node.js
 
 ### 💼 Professional Background
-- **Data Analytics:** Pharmaceutical analytics, SQL, Tableau dashboards, KPI reporting
+- **Data Analytics:** Healthcare analytics, SQL, Tableau dashboards, KPI reporting
 - **Software Engineering:** Enterprise banking applications using Temenos T24
 - **Full-Stack Development:** React and Node.js applications
 
@@ -23,6 +25,6 @@ Generative AI • AI Agents • LangGraph • RAG • LLM Evaluation • Stanfor
 **B.Tech. Computer Science** — Rajasthan Technical University
 
 ### 🤝 Let's Connect
-Open to **AI Engineer** and **Applied AI Engineer** opportunities.
+Open to **AI Engineer, Applied AI, and Forward Deployed Engineer** roles.
 
-[LinkedIn](https://www.linkedin.com/in/aditi-gupta-78bb518b/)
+[Portfolio](https://aditiguptaz.github.io) · [LinkedIn](https://www.linkedin.com/in/aditi-gupta-78bb518b) · aditi.gup30@gmail.com
